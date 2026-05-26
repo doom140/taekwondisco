@@ -31,7 +31,7 @@ public class UnitMovement : MonoBehaviour
     {
         switch (dir)
         {
-            case MoveDir.Left:
+            //case MoveDir.Left:
                 
         }
     }
